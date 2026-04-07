@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Ventas</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23667eea'><path d='M3 3h18v18H3z'/></svg>">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-icon">🏢</div>
+            <h1>Sistema de Ventas</h1>
+        </div>
+        
+        <form id="ventaForm">
+            <div class="form-group">
+                <label>
+                    <span class="label-icon">👤</span>
+                    Cliente
+                </label>
+                <input type="text" id="cliente" placeholder="Ingrese nombre del cliente" autocomplete="off">
+            </div>
+            
+            <div class="form-group">
+                <label>
+                    <span class="label-icon">📦</span>
+                    Producto
+                </label>
+                <input type="text" id="producto" placeholder="Ingrese producto" autocomplete="off">
+            </div>
+            
+            <div class="form-group">
+                <label>
+                    <span class="label-icon">🔢</span>
+                    Cantidad
+                </label>
+                <input type="number" id="cantidad" placeholder="Ingrese cantidad" min="0" step="1" value="0">
+            </div>
+            
+            <div class="form-group">
+                <label>
+                    <span class="label-icon">💰</span>
+                    Precio Unitario
+                </label>
+                <input type="number" id="precio" placeholder="Ingrese precio" min="0" step="0.01" value="0">
+            </div>
+            
+            <div class="form-group total-card">
+                <label>
+                    <span class="label-icon">💵</span>
+                    Total a Pagar
+                </label>
+                <input type="text" id="total" readonly placeholder="S/ 0.00">
+            </div>
+            
+            <div class="button-group">
+                <button type="button" class="btn btn-calculate" id="calcularBtn">
+                    <span>📊</span> Calcular Total
+                </button>
+                <button type="button" class="btn btn-register" id="registrarBtn">
+                    <span>💾</span> Registrar Venta
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
